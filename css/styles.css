@@ -343,9 +343,22 @@
   border-radius: 1rem;
   background-color: var(--color-surface);
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  /* Auf schmalen Viewports seitlich scrollbar statt überzulaufen */
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.land-filter::-webkit-scrollbar {
+  display: none;
 }
 
 .land-filter button {
+  flex-shrink: 0;
+  white-space: nowrap;
+  scroll-snap-align: start;
   border: none;
   border-radius: 0.5em;
   padding: 0.5em 1em;
@@ -371,7 +384,8 @@
 
 .land-filter button:focus-visible {
   outline: 2px solid var(--color-accent);
-  outline-offset: 2px;
+  /* nach innen, sonst schneidet overflow-x den Rahmen ab */
+  outline-offset: -2px;
 }
 
 .card:link,
