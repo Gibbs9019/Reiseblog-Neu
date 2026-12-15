@@ -262,8 +262,9 @@
         <ul class="main-nav-list">
           <li><a class="main-nav-link" href="index.html">Start</a></li>
           <li>
-            <a class="main-nav-link" href="queenstown.html">Aktueller Post</a>
+            <a class="main-nav-link" href="natales.html">Aktueller Post</a>
           </li>
+          <li><a class="main-nav-link" href="index.html#suedamerika">Südamerika</a></li>
           <li><a class="main-nav-link" href="index.html#neuseeland">Neuseeland</a></li>
           <li><a class="main-nav-link" href="index.html#australien">Australien</a></li>
           <li><a class="main-nav-link" href="#">Über uns</a></li>
@@ -366,12 +367,12 @@
         <div class="container grid grid--1-cols">
           <div class="map-landing">
             <img
-              src="https://img.reiseblog-hollmann.de/maps/queenstown-1800.avif"
+              src="https://img.reiseblog-hollmann.de/maps/elchalten-1800.avif"
               srcset="
-                https://img.reiseblog-hollmann.de/maps/queenstown-400.avif   400w,
-                https://img.reiseblog-hollmann.de/maps/queenstown-800.avif   800w,
-                https://img.reiseblog-hollmann.de/maps/queenstown-1200.avif 1200w,
-                https://img.reiseblog-hollmann.de/maps/queenstown-1600.avif 1600w
+                https://img.reiseblog-hollmann.de/maps/elchalten-400.avif   400w,
+                https://img.reiseblog-hollmann.de/maps/elchalten-800.avif   800w,
+                https://img.reiseblog-hollmann.de/maps/elchalten-1200.avif 1200w,
+                https://img.reiseblog-hollmann.de/maps/elchalten-1600.avif 1600w
               "
               sizes="(min-width: 1200px) 600px, (min-width: 660px) 60vw, calc(100vw - 48px)"
               class="map"
@@ -379,7 +380,7 @@
               decoding="async"
               width="1800"
               height="1800"
-              alt="Karte mit Markierung auf Queenstown, Neuseeland"
+              alt="Karte mit Markierung auf El Chaltén, Argentinien"
             />
           </div>
           <!-- <div class="current-weather">
@@ -416,7 +417,10 @@
             role="group"
             aria-label="Beiträge nach Land auswählen"
           >
-            <button type="button" data-land="neuseeland" aria-pressed="true">
+            <button type="button" data-land="suedamerika" aria-pressed="true">
+              Südamerika
+            </button>
+            <button type="button" data-land="neuseeland" aria-pressed="false">
               Neuseeland
             </button>
             <button type="button" data-land="australien" aria-pressed="false">
@@ -425,6 +429,52 @@
           </div>
         </div>
         <div class="container grid grid--max3-cols">
+          <a href="natales.html" class="card" data-land="suedamerika">
+            <div class="card-img-container">
+              <img
+                src="https://img.reiseblog-hollmann.de/natales/Bild-27-5095.avif"
+                srcset="
+                  https://img.reiseblog-hollmann.de/natales/Bild-27-400.avif   400w,
+                  https://img.reiseblog-hollmann.de/natales/Bild-27-800.avif   800w,
+                  https://img.reiseblog-hollmann.de/natales/Bild-27-1200.avif 1200w,
+                  https://img.reiseblog-hollmann.de/natales/Bild-27-1600.avif 1600w
+                "
+                sizes="(min-width: 1200px) 365px, (min-width: 934px) calc(33.33dvw - 100px) ,(min-width: 621px) calc(50dvw - 66px), calc(100dvw - 34px)"
+                class="card-img"
+                loading="lazy"
+                decoding="async"
+                width="4000"
+                height="3000"
+                alt="Zwei junge Guanakos stehen in der grasbewachsenen Steppe und blicken in die Kamera"
+              />
+            </div>
+            <div class="description-container">
+              <p class="card-description">Puerto Natales</p>
+            </div>
+          </a>
+          <a href="elcalafate.html" class="card" data-land="suedamerika">
+            <div class="card-img-container">
+              <img
+                src="https://img.reiseblog-hollmann.de/elcalafate/Bild-12-5095.avif"
+                srcset="
+                  https://img.reiseblog-hollmann.de/elcalafate/Bild-12-400.avif   400w,
+                  https://img.reiseblog-hollmann.de/elcalafate/Bild-12-800.avif   800w,
+                  https://img.reiseblog-hollmann.de/elcalafate/Bild-12-1200.avif 1200w,
+                  https://img.reiseblog-hollmann.de/elcalafate/Bild-12-1600.avif 1600w
+                "
+                sizes="(min-width: 1200px) 365px, (min-width: 934px) calc(33.33dvw - 100px) ,(min-width: 621px) calc(50dvw - 66px), calc(100dvw - 34px)"
+                class="card-img"
+                loading="lazy"
+                decoding="async"
+                width="4000"
+                height="3000"
+                alt="Zerklüftete, blau schimmernde Abbruchkante des Perito-Moreno-Gletschers, davor treiben Eisstücke im Wasser, dahinter braune Berghänge"
+              />
+            </div>
+            <div class="description-container">
+              <p class="card-description">El Calafate</p>
+            </div>
+          </a>
           <a href="queenstown.html" class="card" data-land="neuseeland">
             <div class="card-img-container">
               <img

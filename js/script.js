@@ -143,7 +143,7 @@ if (landFilter) {
     showLand(
       landButtons.some((btn) => btn.dataset.land === savedLand)
         ? savedLand
-        : "neuseeland",
+        : "suedamerika",
     );
   }
 }

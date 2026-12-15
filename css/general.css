@@ -331,7 +331,7 @@ li {
 }
 
 .grid--max3-cols {
-  grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(28rem, 100%), 1fr));
   column-gap: var(--space-m);
   row-gap: var(--space-l);
 }
